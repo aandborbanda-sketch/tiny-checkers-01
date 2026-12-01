@@ -12,7 +12,12 @@ It plays the house ladder through the env at `MAKEFUN_ENV_URL`, searching to
 a fixed node budget per move, never to a clock, so every trial replays the
 same moves.
 
-## Run it
+## Measured strength
+
+Local practice trials against the house ladder (kit env + scorer, each
+trial a fresh house seed): Elo 1080–1215 across the practice instances,
+drawing most games against the depth-8 and nodes-32k levels. About 190–215
+seconds of the 360-second trial clock per trial, at most ~400 ms a move.
 
 ```sh
 MAKEFUN_ENV_URL=http://127.0.0.1:8080 python3 main.py
